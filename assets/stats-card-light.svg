@@ -28,7 +28,7 @@
       <!-- Label -->
       <text class="label" x="45" y="18" dominant-baseline="central">STARS</text>
       <!-- Value -->
-      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">170</text>
+      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">171</text>
     </g>
   
     <g transform="translate(247, 16)">
@@ -45,7 +45,7 @@
       <!-- Label -->
       <text class="label" x="45" y="18" dominant-baseline="central">TOTAL CONTRIBS</text>
       <!-- Value -->
-      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">1.9K</text>
+      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">2.0K</text>
     </g>
 
   <!-- Row 2 -->
@@ -64,7 +64,7 @@
       <!-- Label -->
       <text class="label" x="45" y="18" dominant-baseline="central">COMMITS</text>
       <!-- Value -->
-      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">1.4K</text>
+      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">1.5K</text>
     </g>
   
     <g transform="translate(247, 66)">
@@ -81,7 +81,7 @@
       <!-- Label -->
       <text class="label" x="45" y="18" dominant-baseline="central">PULL REQUESTS</text>
       <!-- Value -->
-      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">110</text>
+      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">120</text>
     </g>
 
   <!-- Row 3 -->
@@ -100,7 +100,7 @@
       <!-- Label -->
       <text class="label" x="45" y="18" dominant-baseline="central">MERGE RATE</text>
       <!-- Value -->
-      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">91.8%</text>
+      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">92.5%</text>
     </g>
   
     <g transform="translate(247, 116)">
@@ -153,7 +153,7 @@
       <!-- Label -->
       <text class="label" x="45" y="18" dominant-baseline="central">CODE REVIEWS</text>
       <!-- Value -->
-      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">30</text>
+      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">32</text>
     </g>
 
   <!-- Row 5 -->
