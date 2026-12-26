@@ -45,7 +45,7 @@
       <!-- Label -->
       <text class="label" x="45" y="18" dominant-baseline="central">TOTAL CONTRIBS</text>
       <!-- Value -->
-      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">2.0K</text>
+      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">2.1K</text>
     </g>
 
   <!-- Row 2 -->
@@ -64,7 +64,7 @@
       <!-- Label -->
       <text class="label" x="45" y="18" dominant-baseline="central">COMMITS</text>
       <!-- Value -->
-      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">1.5K</text>
+      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">1.6K</text>
     </g>
   
     <g transform="translate(247, 66)">
@@ -81,7 +81,7 @@
       <!-- Label -->
       <text class="label" x="45" y="18" dominant-baseline="central">PULL REQUESTS</text>
       <!-- Value -->
-      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">120</text>
+      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">121</text>
     </g>
 
   <!-- Row 3 -->
@@ -100,7 +100,7 @@
       <!-- Label -->
       <text class="label" x="45" y="18" dominant-baseline="central">MERGE RATE</text>
       <!-- Value -->
-      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">92.5%</text>
+      <text class="value" x="197" y="18" text-anchor="end" dominant-baseline="central">92.6%</text>
     </g>
   
     <g transform="translate(247, 116)">
